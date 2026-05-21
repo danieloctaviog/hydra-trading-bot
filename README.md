@@ -160,4 +160,4 @@ I built this because I wanted to understand how automated decision-making works 
 
 ---
 
-*Daniel Octavio — [LinkedIn](https://linkedin.com/in/TUURL)*
+*Daniel Octavio — [LinkedIn](https://www.linkedin.com/in/daniel-octavio-garc%C3%ADa-b82247108)*
